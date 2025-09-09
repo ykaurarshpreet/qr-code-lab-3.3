@@ -1,0 +1,62 @@
+body {
+    background-color:hsl(212, 45%, 89%);
+    width: 100%;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.content {
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    width: 320px;
+    padding: 20px;
+    height: 499px;
+}
+
+img {
+    width: 100%;
+    border-radius: 5%;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    text-align: center;
+    color: hsl(218, 44%, 22%);
+
+}
+
+p {
+    font-size: 15px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    padding: 10px;
+    text-align: center;
+    color: hsl(216, 15%, 48%);
+}
+
+.attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+.attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+@media (max-width:320px){
+    .content{
+        width: 310px;
+        height: auto;
+    }
+}
+
