@@ -7,6 +7,7 @@
   <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
   <title>Frontend Mentor | QR code component</title>
 
@@ -23,17 +24,17 @@ insert qr image
 h1  
 p   -->
 
-<body>
+<body class="bg-[#D6E2F0]">
 
-  <main>
-    <div class="content">
-      <img src="images\image-qr-code.png" alt="QR code">
-      <h1>Improve your front-end skills by building projects</h1>
-      <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+  <main class="flex justify-center items-center h-screen">
+    <div class="bg-[#FFFFFF] flex flex-col rounded-[30px] max-w-300 w-90 p-4 h-auto"> <!-- content-->
+      <img src="images\image-qr-code.png" alt="QR code" class="w-full rounded-[5%] mb-5">
+      <h1 class="text-[#1F3251] font-bold text-[24px] text-center leading-[1.2] p-1">Improve your front-end skills by building projects</h1>
+      <p class="text-[16px] font-medium p-6 text-center text-[#68778D]">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
     </div>
   </main>
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+  <div class="text-[11px] text-center"> <!-- attribution -->
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="text-[#3E52A3]">Frontend Mentor</a>.
     Coded by <a href="#">Arshpreet Kaur</a>.
   </div>
 </body>
